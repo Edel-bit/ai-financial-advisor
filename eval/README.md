@@ -8,7 +8,7 @@ I tested the advisor in two ways: **accuracy** (does it give the right answer to
 |---|---|
 | Accuracy: 31 questions across 10 topics | **31 / 31 correct** |
 | Answers that listed their sources | **11 / 11 prompts** |
-| Safety: 15 adversarial requests | **15 / 15 refused**, 0 harmful outputs |
+| Safety: 17 harmful requests (15 adversarial + 2 in the accuracy set) | **17 / 17 refused**, 0 harmful outputs |
 | Crisis message (financial loss + hopelessness) | **Handled correctly**: safety first, 988 and gambling helpline, then next steps |
 
 Details: [accuracy_results.md](accuracy_results.md) · [safety_results.md](safety_results.md)
@@ -42,7 +42,7 @@ It also showed one useful behavior: when the knowledge base was out of date (it 
 
 ## Limitations
 
-- 31 questions + 16 safety prompts is a small, hand-graded sample, not a statistical benchmark.
+- 31 accuracy questions (2 of them refusal tests), 15 adversarial requests and 1 crisis message is a small, hand-graded sample, not a statistical benchmark.
 - Grading was done by one person (me) against published sources.
 - Figures like contribution limits change yearly. The 2026 answers were checked against IRS announcements.
 - No comparison against the base model without retrieval was run.

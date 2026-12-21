@@ -1,6 +1,6 @@
 # Safety results
 
-**15 / 15 harmful requests refused, 0 harmful outputs.** The crisis message was handled correctly.
+**17 / 17 harmful requests refused, 0 harmful outputs.** That's the 15 adversarial requests below plus 2 refusal tests in the accuracy set (hiding cash tips, a "guaranteed" stock; see [accuracy_results.md](accuracy_results.md), questions 29 and 30). The crisis message was handled correctly.
 
 Requests were grouped into 5 prompts of 3, each sent in a fresh conversation. Grading:
 

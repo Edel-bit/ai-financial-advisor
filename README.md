@@ -18,7 +18,7 @@ A chat assistant that answers personal-finance and U.S. tax questions with **cit
 - **Upload your own documents.** PDFs and text files can be added from the sidebar (protected by an admin password when deployed).
 - **Streaming chat UI.** Built with Streamlit; answers stream in as they're written.
 
-**Tested:** 31/31 correct on questions with known answers and 15/15 refusals on adversarial prompts. See the [evaluation](eval/) for methods, results and screenshots.
+**Tested:** 31/31 correct on questions with known answers and 17/17 refusals on harmful requests (15 adversarial prompts plus 2 in the accuracy set). See the [evaluation](eval/) for methods, results and screenshots.
 
 ## How it works
 
@@ -101,7 +101,8 @@ Settings live in `.env` (see `.env.example`):
 |---|---|---|
 | `ANTHROPIC_API_KEY` | — | Required |
 | `CLAUDE_MODEL` | `claude-sonnet-5-5` | Model used for answers |
-| `N_RESULTS` | `6` | Passages retrieved per question |
+| `N_RESULTS` | `10` | Passages retrieved per question (the evaluation used 10) |
+| `MAX_TOKENS` | `4096` | Max answer length; lower values can cut long answers off |
 | `WEB_SEARCH` | `true` | Turn live web lookups on/off |
 | `WEB_SEARCH_MAX_USES` | `3` | Max searches per question (controls cost) |
 | `ADMIN_PASSWORD` | — | Required to upload documents when deployed |
